@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Yadav</title>
+<meta name="description" content="Ayush Yadav builds data and AI systems. IISER Pune BS-MS, with an economics thesis at IIT Delhi.">
+<link rel="canonical" href="https://ayushyadavvv.github.io/">
+<meta property="og:title" content="Ayush Yadav"><meta property="og:type" content="website"><meta property="og:url" content="https://ayushyadavvv.github.io/">
+<meta property="og:description" content="I build data and AI systems, and test them until they break.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%2306363d' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23ff6b4a' d='M3 1h2v1h1v1h1v4H5V5H3v2H1V3h1V2h1z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--petrol:#06363d;--deep:#04242a;--coral:#ff6b4a;--mint:#cdf3e7;--pink:#ffd0da;--ink:#170f0d;--pale:#f1fbf8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--petrol);color:var(--pale);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Unbounded,"Arial Black",sans-serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(28px,3.6vw,46px)}h3{margin:0;font-size:20px;line-height:1.3}
+p{margin:0;max-width:60ch}a{color:inherit;text-underline-offset:4px}img,canvas{max-width:100%}
+section,footer{position:relative;padding:clamp(56px,8vw,112px) max(5vw,20px)}.in{position:relative;z-index:2;max-width:1240px;margin:auto}
+.go,button{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid currentColor;border-radius:99px;background:none;color:inherit;font:600 16px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s}
+.go:hover,button:hover{transform:translateY(-3px)}:focus-visible{outline:3px solid currentColor;outline-offset:4px}.row{display:flex;flex-wrap:wrap;gap:12px}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+
+<style>
+nav{position:fixed;z-index:5;top:12px;left:50%;transform:translateX(-50%);display:flex;gap:2px;padding:4px;border-radius:99px;background:var(--ink);color:#fff;max-width:calc(100vw - 24px)}
+nav a{padding:10px 14px;border-radius:99px;font-size:15px;font-weight:500;text-decoration:none;white-space:nowrap}nav a:hover{background:#fff;color:var(--ink)}
+#top{overflow:clip;min-height:100svh;display:grid;align-items:center;background:var(--petrol)}#top .in{width:100%}
+h1,#contact h2,#top p{width:fit-content}h1{font-size:clamp(44px,8.6vw,124px);letter-spacing:-.03em}#top p{font-size:clamp(18px,1.6vw,22px);line-height:1.5;max-width:34ch;margin:22px 0 28px}
+#top .stage{position:absolute;inset:0}
+#top .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,4vw,64px);align-items:center}
+#hi{position:relative;border:0;padding:0;border-radius:0;display:block;height:min(80svh,56vw,760px);aspect-ratio:112/137;align-self:end}#hi:hover{transform:none}#me{position:absolute;left:-15%;top:-15%;width:130%;height:130%;max-width:none;pointer-events:none}
+@media(max-width:760px){#top{padding-top:76px;padding-bottom:130px}#top .in{grid-template-columns:minmax(0,1fr);margin-top:0;gap:14px}#hi{order:-1;justify-self:center}#hi{height:min(44svh,370px)}nav a{padding:10px 11px}}
+</style>
+<nav aria-label="Sections"><a href="#paystream">Projects</a><a href="#research">Research</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<section id="top" data-scene="river"><div class="stage"></div><div class="in"><div>
+<h1>Ayush<br>Yadav</h1>
+<p>I build data and AI systems, and test them until they break. Interdisciplinary science at IISER Pune, economics thesis at IIT Delhi.</p>
+<div class="row"><a class="go" href="#paystream">See the projects</a><a class="go" href="https://github.com/ayushyadavvv">GitHub</a></div>
+</div>
+<button id="hi" type="button" aria-label="Scatter the pixels of the portrait"><canvas id="me" role="img" aria-label="Portrait of Ayush Yadav in a suit and tie, made of small coloured pixels"></canvas></button>
+</div></section>
+
+<style>
+.show{min-height:100svh;display:grid;align-items:center}.show .in{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:center}
+.show .stage{height:min(66vh,600px)}.show.flip .stage{order:-1}.show.flip .in{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.show h2+p{margin:18px 0 26px}.facts{list-style:none;margin:0 0 28px;padding:0}.facts li{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:baseline;padding:10px 0;border-top:2px solid currentColor}
+.facts b{white-space:nowrap;font:700 24px Unbounded,sans-serif}.tech{font-size:15px;margin-bottom:22px}
+#paystream{background:var(--coral);color:var(--ink)}#docsage{background:var(--pink);color:var(--ink)}#chronorag{background:var(--deep)}#research{background:var(--mint);color:var(--deep)}
+#state{font-weight:600;min-height:1.6em;margin:12px 0 18px}
+@media(max-width:760px){.show .in,.show.flip .in{grid-template-columns:minmax(0,1fr)}.show .stage,.show.flip .stage{order:-1;height:44vh}.facts li{grid-template-columns:122px 1fr}.facts b{font-size:19px}#chronorag .stage{margin-bottom:28px}}
+</style>
+<section id="paystream" class="show" data-scene="pay"><div class="in"><div>
+<h2>PayStream</h2>
+<p>A payment platform with live fraud detection. Every dot is a payment. Crash the fraud engine and watch what happens to the money.</p>
+<div class="row" style="margin-bottom:6px"><button id="kill" type="button">Crash the fraud engine</button></div><p id="state" role="status">Payments are flowing.</p>
+<ul class="facts"><li><b>3,000</b><span>payments sent through 3 real Kafka brokers in the public test</span></li><li><b>2</b><span>failures on purpose: the fraud engine killed, one broker stopped</span></li><li><b>0</b><span>payments lost, stuck or decided twice</span></li></ul>
+<p class="tech">Python, Apache Kafka, PostgreSQL, Avro, Docker</p>
+<a class="go" href="https://github.com/ayushyadavvv/paystream">Code and test results</a>
+</div><div class="stage"></div></div></section>
+
+<section id="docsage" class="show flip" data-scene="docs"><div class="in"><div>
+<h2>DocSage</h2>
+<p>Ask your own documents a question. It finds the closest passages, answers with sources, and says so when the answer isn't there.</p>
+<ul class="facts"><li><b>25 of 28</b><span>test questions answered correctly by a small open model</span></li><li><b>8 of 8</b><span>unanswerable questions refused instead of made up</span></li><li><b>96%</b><span>of the time, the right passage is in the top 3</span></li></ul>
+<p class="tech">Python, Qdrant, BM25, reranking, open-source LLMs, FastAPI</p>
+<a class="go" href="https://github.com/ayushyadavvv/docsage">Code and test results</a>
+</div><div class="stage"></div></div></section>
+
+<section id="chronorag" class="show" data-scene="price"><div class="in"><div>
+<h2>ChronoRAG</h2>
+<p>Tomorrow's electricity price in Germany, hour by hour. The dots are real prices from 14 to 20 December 2026. The line is what the system forecast the day before.</p>
+<ul class="facts"><li><b>24%</b><span>less error than a strong classic model</span></li><li><b>354</b><span>days of 2026 forecast, using only what was known before each one</span></li><li><b>98%</b><span>of the profit a perfect forecast would earn with a battery</span></li></ul>
+<p class="tech">Chronos-2, Toto 2.0, and pipelines for Snowflake and Pinecone</p>
+<a class="go" href="https://github.com/ayushyadavvv/chronorag">Code and test results</a>
+</div><div class="stage"></div></div></section>
+
+<section id="research" class="show flip" data-scene="map"><div class="in"><div>
+<h2>Why poverty falls in clusters</h2>
+<p>For my master's thesis at IIT Delhi I compared 540 Indian districts across two national health surveys. Districts that improved sit next to others that improved.</p>
+<ul class="facts"><li><b>540</b><span>districts, one dot each. Positions here are an illustration, not a map</span></li><li><b>2</b><span>survey rounds, NFHS-4 and NFHS-5, cleaned and merged</span></li></ul>
+<p>Gains in female literacy and fewer early marriages were the key factors linked with the drop.</p>
+<p class="tech" style="margin-top:18px">Python, R, Stata, SQL. Moran's I, LISA and regression. Mentor: Prof. Ankush Agrawal</p>
+</div><div class="stage"></div></div></section>
+
+<style>
+#work{background:#fff;color:var(--ink)}#work .in>h2{margin-bottom:34px}.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,80px)}
+.list article{padding:24px 0;border-top:2px solid var(--ink)}.list p{margin-top:8px}.list small{display:block;font-size:15px;margin-top:10px;color:#5b4c47}.more{padding-top:24px;border-top:2px solid var(--ink)}
+#path{background:var(--petrol)}#path .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px)}#path h2{margin-bottom:26px}
+dl{margin:0}dt{font-weight:600;font-size:19px;line-height:1.35}dd{margin:4px 0 22px;color:#c3dedb}
+@media(max-width:760px){.list,#path .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work"><div class="in"><h2>More data work</h2><div class="list">
+<article><h3>Card fraud and reconciliation dashboard</h3><p>Matched 2.8 lakh card transactions between two systems and explained 99.6% of the mismatches by root cause.</p><small>SQL, Power BI. 2026</small></article>
+<article><h3>Mini bank data mesh</h3><p>Mapped 126 fields across 3 business areas and built 45 data quality checks, each area with an owner and a freshness target.</p><small>SQL, Python, dbt, OpenMetadata, Power BI. 2026</small></article>
+<article><h3>AI-assisted field mapping</h3><p>Suggests how fields in two systems match, for an analyst to approve. 78% of suggestions were correct, and first drafts took about 60% less time.</p><small>Python, LLM API, Streamlit. 2026</small></article>
+<article><h3>Credit card default risk</h3><p>Compared logistic regression, random forest and XGBoost on how well they catch customers who will default.</p><small>Python, scikit-learn, XGBoost. 2026</small></article>
+</div><p class="more">Also: employee attrition, customer churn, customer lifetime value, energy forecasting with ARIMA, and market basket analysis.</p></div></section>
+
+<section id="path"><div class="in"><div><h2>Path so far</h2><dl>
+<dt>MS thesis researcher, IIT Delhi</dt><dd>Economics, May 2025 to May 2026</dd>
+<dt>Integrated BS-MS, IISER Pune</dt><dd>Interdisciplinary Science, 2021 to 2026</dd>
+<dt>Startup idea Mnext, AIC Seed IISER Pune</dt><dd>Selected for the AIC-NITI Aayog Seed STEP programme, with a cash grant. October 2022 to March 2023</dd>
+<dt>Social media lead and editor-in-chief</dt><dd>Entrepreneurship and Innovation Club, IISER Pune</dd>
+<dt>Recognition</dt><dd>Trimurti Scholarship. Top 8 at Pravega, IISc. Finalist, Devbhomi Cyber Hackathon, IIT Roorkee</dd></dl></div>
+<div><h2>Toolbox</h2><dl>
+<dt>Languages</dt><dd>Python, SQL, R, Stata</dd>
+<dt>AI and machine learning</dt><dd>Retrieval, reranking, LLM evaluation, forecasting, scikit-learn, XGBoost</dd>
+<dt>Data systems</dt><dd>Kafka, PostgreSQL, Snowflake SQL, vector databases, dbt, Docker, GitHub Actions</dd>
+<dt>Analysis and reporting</dt><dd>Power BI, Excel, regression, spatial analysis, GIS, data quality checks</dd></dl></div></div></section>
+
+<style>
+#contact{background:var(--coral);color:var(--ink);min-height:86svh;display:grid;align-items:center}#contact .in{width:100%}#contact .stage{position:absolute;inset:0}
+#contact h2{font-size:clamp(34px,6.4vw,84px);letter-spacing:-.02em}.mail{display:inline-block;margin:26px 0;font-size:clamp(18px,2.4vw,30px);font-weight:600;overflow-wrap:anywhere}
+footer{background:var(--ink);color:#fff;padding-block:26px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+<section id="contact" data-scene="river"><div class="stage"></div><div class="in"><h2>Have data that needs sense made of it?</h2>
+<a class="mail" href="mailto:ayushyadavspn01@gmail.com">ayushyadavspn01@gmail.com</a>
+<div class="row"><button id="copy" type="button">Copy email</button><a class="go" href="https://github.com/ayushyadavvv">GitHub</a></div></div></section>
+<footer><div class="in"><span>Ayush Yadav, Pune, India</span><span>Electricity data: Bundesnetzagentur | SMARD.de, CC BY 4.0</span></div></footer>
+
+<script>
+{
+const PRICE={"a":[172,168,161,157,159,159,195,257,249,256,253,254,235,212,210,213,207,228,207,197,170,170,167,152,129,132,130,131,131,138,150,171,190,189,178,170,164,170,177,194,200,190,187,180,172,161,154,144,142,137,128,116,119,124,141,165,180,178,163,147,140,145,163,178,184,184,179,169,151,127,126,127,113,111,110,110,118,137,156,173,190,188,187,185,182,184,197,207,215,224,219,210,197,187,176,172,157,149,141,133,133,134,149,167,178,177,173,166,167,164,171,181,185,182,183,174,165,159,156,136,111,115,110,102,103,101,99,104,110,124,124,122,138,146,149,152,162,169,166,158,155,154,154,143,157,153,155,155,154,154,158,164,172,175,177,180,183,187,195,209,223,223,218,214,209,198,186,171],"f":[174,170,167,164,167,179,217,265,291,289,280,263,249,249,258,261,263,264,258,244,220,201,190,178,142,135,128,120,120,129,148,176,193,194,184,172,164,163,176,192,199,208,205,198,181,172,170,161,133,129,125,120,121,130,150,176,191,188,177,166,160,162,175,191,194,193,187,177,163,152,145,134,121,118,114,110,111,120,142,172,191,192,180,171,171,181,203,224,241,248,246,235,217,198,188,176,160,154,146,138,136,140,156,176,188,187,175,164,160,161,172,184,191,192,188,180,168,159,156,151,129,123,116,110,107,107,109,118,128,129,124,119,115,114,120,129,137,146,146,145,139,138,139,134,139,137,136,136,138,141,144,150,162,174,180,182,186,188,199,213,218,226,224,219,208,198,193,181]};
+const cv=document.getElementById('c'),g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const secs=[...document.querySelectorAll('[data-scene]')].map(el=>({el,stage:el.querySelector('.stage'),scene:el.dataset.scene,id:el.id}));
+let W,H,small,N,t=0,last=0,cur=null,downUntil=0,wasDown=false,mouse={x:-999,y:-999};
+// repeatable random numbers, so every particle keeps its character
+const rnd=(i,k)=>{const x=Math.sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};
+const MAX=1500,ps=Array.from({length:MAX},(_,i)=>({x:0,y:0,u:rnd(i,1),r:rnd(i,2),q:rnd(i,3),z:rnd(i,4),s:1,c:0,hold:0}));
+const lo=0,hi=Math.max(...PRICE.a,...PRICE.f)*1.04;
+const isFraud=i=>i%13===0;
+// 540 districts: smooth hills of improvement, so that neighbours are alike
+const COLS=27,hill=i=>{const x=i%COLS/COLS,y=(i/COLS|0)/20;return Math.exp(-((x-.28)**2+(y-.3)**2)*26)+Math.exp(-((x-.74)**2+(y-.62)**2)*20)+.22*rnd(i,9)};
+const centres=Array.from({length:8},(_,k)=>{const a=k*2.4,h=1-2*(k+.5)/8,r=Math.sqrt(1-h*h);return[Math.cos(a)*r,h,Math.sin(a)*r]});
+let ask={at:-9,k:0};
+const COLORS={top:['#cdf3e7','#ff6b4a','#4f9aa0'],contact:['#170f0d','#fff','#ffb09c'],paystream:['#170f0d','#fff','#170f0d'],docsage:['#06363d','#ff4a24','#8f5f6c'],chronorag:['#cdf3e7','#ff6b4a','#2f6d74'],research:['#06363d','#ff5a36','#7fbfb0']};
+
+const scenes={
+ river(p,i,R,dt){ // a flowing river with lanes
+  p.u+=dt*(.035+.06*p.r);if(p.u>1.05){p.u-=1.1;p.jump=1}
+  const phone=R.w<760,mid=(phone?.82:.86)+(phone?.05:.1)*Math.sin(p.u*5.2+t*.25)-(phone?0:.5)*p.u,wide=(phone?.16:.3)*(.35+.65*Math.sin(Math.PI*Math.min(1,Math.max(0,p.u))))+.04;
+  return[p.u,mid+(p.q-.5)*2*wide*(.6+.4*Math.sin(p.u*9+p.r*6+t*.5)),1+p.z*(phone?1.6:2.6),i%9===0?1:p.z<.45?2:0]},
+ pay(p,i,R,dt){ // payments pass a gate; when it is down they wait, and none disappear
+  if(i>=(small?260:520))return null;
+  const down=t<downUntil,fast=t-downUntil<2.2&&downUntil>0?2.2:1,gate=.5,stop=gate-.03-p.q*.24;
+  if(down&&p.u<=gate&&p.u+dt*.2>=stop){p.u=Math.min(p.u,stop);p.hold=1}else{p.u+=dt*(.1+.08*p.r)*(p.hold?fast*1.4:1);if(p.u>gate)p.hold=0}
+  if(p.u>1.02){p.u=-.02;p.jump=1}
+  const past=Math.max(0,p.u-gate)/.5,spread=(p.r-.5)*(p.hold?.62:.34),y=isFraud(i)?.42+spread*(1-past)+past*.44:.42+spread*(.4+.6*Math.abs(1-past*2));
+  return[p.u,y+(p.hold?.006*Math.sin(t*9+i):0),isFraud(i)?4.4:3,isFraud(i)&&p.u>gate?1:0]},
+ docs(p,i,R){ // meaning space: eight documents, one question
+  if(i>=(small?420:900))return null;
+  const k=i%8,c=centres[k],a=t*.22,f=.34*Math.cbrt(p.q),b=p.r*6.283,e=Math.acos(2*p.z-1);
+  const X=c[0]*.8+f*Math.sin(e)*Math.cos(b),Y=c[1]*.8+f*Math.cos(e),Z=c[2]*.8+f*Math.sin(e)*Math.sin(b);
+  const x=X*Math.cos(a)+Z*Math.sin(a),z=Z*Math.cos(a)-X*Math.sin(a),d=1/(1.9-z*.55),m=Math.min(R.w,R.h)/R.w,n=Math.min(R.w,R.h)/R.h;
+  const lit=k===ask.k&&f<.2;return[.5+x*d*.78*m,.5+Y*d*.78*n,lit?5:1.3+d*2.4,lit?1:z>0?0:2]},
+ price(p,i,R){ // one column of dots per hour, real prices
+  const n=PRICE.a.length,m=small?5:8;if(i>=n*m)return null;
+  const h=i%n,row=i/n|0,v=PRICE.a[h],y=1-(v-lo)/(hi-lo);
+  return[(h+.5)/n,y+(1-y)*row/m,row?1.5:3,row?2:0]},
+ map(p,i,R){ // 540 dots, neighbours alike
+  if(i>=540)return null;
+  const h=hill(i),w=Math.max(0,Math.sin(t*1.1-(i%COLS)*.16-(i/COLS|0)*.12)),s=Math.min(R.w/COLS,R.h/20);
+  return[.5+((i%COLS)-13)*s/R.w,.5+((i/COLS|0)-9.5)*s/R.h,s*(.12+.3*Math.min(1,h))*(1+.14*w),h>.5?1:h>.25?0:2]}
+};
+function line(R,data,color,w,dash){g.beginPath();data.forEach((v,h)=>{const x=R.x+(h+.5)/data.length*R.w,y=R.y+(1-(v-lo)/(hi-lo))*R.h;h?g.lineTo(x,y):g.moveTo(x,y)});g.strokeStyle=color;g.lineWidth=w;g.lineJoin='round';g.stroke()}
+function label(txt,x,y,color,align='left',size=15){g.font=`600 ${size}px "Instrument Sans",sans-serif`;g.fillStyle=color;g.textAlign=align;g.fillText(txt,x,y)}
+const under={
+ pay(R){const x=R.x+R.w*.5,on=t>=downUntil,top=R.y+R.h*.1,h=R.h*.62;g.globalAlpha=on?1:.25+.2*Math.sin(t*12);g.fillStyle='#170f0d';g.beginPath();g.roundRect(x-7,top,14,h,7);g.fill();g.globalAlpha=1;
+  label(on?'Fraud engine':'Fraud engine is down',x,top-14,'#170f0d','center');label('Settled',R.x+R.w,R.y+R.h*.18,'#170f0d','right');label('Declined',R.x+R.w,R.y+R.h*.99,'#fff','right')},
+ docs(){},
+ price(R){[0,100,200].forEach(v=>{const y=R.y+(1-(v-lo)/(hi-lo))*R.h;g.fillStyle='#1b4a50';g.fillRect(R.x,y,R.w,1);if(v)label('€'+v,R.x,y-7,'#9cc9c6','left',14)})},
+ map(){},river(){}
+};
+const over={
+ price(R){line(R,PRICE.f,'#ff6b4a',3);const days=small?['Mon','Tue','Wed','Thu','Fri','Sat','Sun']:['Mon 14','Tue 15','Wed 16','Thu 17','Fri 18','Sat 19','Sun 20'];days.forEach((d,k)=>label(d,R.x+(k+.5)/7*R.w,R.y+R.h+22,'#9cc9c6','center',14));label('Forecast',R.x+R.w,R.y+4,'#ff6b4a','right');label('Real price',R.x+R.w-78,R.y+4,'#cdf3e7','right')},
+ docs(R){const lit=ps.filter((p,i)=>i<(small?420:900)&&p.c===1).sort((a,b)=>a.q-b.q).slice(0,4);const x=R.x+R.w*.5,y=R.y+R.h*.5;g.strokeStyle='#ff4a24';g.lineWidth=2;lit.forEach(p=>{g.beginPath();g.moveTo(x,y);g.lineTo(p.x,p.y);g.stroke()});g.fillStyle='#170f0d';g.beginPath();g.arc(x,y,9,0,7);g.fill();g.beginPath();g.roundRect(x-62,y-46,124,30,15);g.fill();label('Your question',x,y-26,'#fff','center')}
+};
+// the portrait: his photo as pixels in the site's colours. They fly in, shimmer, and move away from the pointer
+const FACE={"w": 112, "h": 137, "d": ".......................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................fha9998abfkea6.......................................................................................sjc7555689a9754334667675434d................................................................................sf877534443355667986333125557524c.............................................................................f96553210123454566778667753113455348bh.........................................................................d63332100021234555566665447865112464366a.......................................................................e545432110145554123566324223578650127523549u...................................................................c75432224444334421000013333311236543015412517lf..............................................................gb774355666556787533220000134343212255331044221154hw...........................................................a765345577678744344432111000024562222244221033012212al........................................................gb65334456654431012223445544331111234332123321132012122b.......................................................ga5323456664444555656786654221014420001235312332011010124ds....................................................d6323567664466655433576333211111112341000112221110000001113in..................................................e6467544443544332312433223321000111243332111122221000000100057s.................................................84786444357567998787654664323200000025222101102323210000000007n................................................956554344443367887875443333431011011011531012210022101100000006t...............................................b634424545445676655554443323222222221111243000132001110000000004mpx............................................d8312455556543323444445544443433321212000002300000200000100000002btz............................................b412455555321125545567555564453211101011111313100000000000000000018t...........................................d81221355311132112345577786533222111000000011432220000000000000000005...........................................e421025542344456655577887655333321200021100001222133200000000100000017.........................................h7402345434334676665554434665445433112110000000121202410100200020100002c........................................b62121234545443333454222346655445432111121100000022101302100000212210125i......................................e6612122332664212465432224568a85322224312210100000001000221100001112332258......................................a45112111167536876543357778ba641221121221221000000000000011111000221235437n.....................................8441210004545754344334667654211220000111231010000001000001221100132223456aeq...................................h5311100035455334644444763322122100000123334300000011100000221211133223456ch....................................e41120002113545645434465323332232333113553530001113434200002211211253457666kz...................................b2311101002876435445456434523454578415674531113443566661000123222136421247cjz...................................c3221110027633485456566556566778bca64ab954525479647b88b4130144232345721245av....................................83310210125143996565567766899abdfhe7cghb8bc785ab848eaad9342235332355751352al....................................84220111022228de97579a999bbccdfhikgajjgehfadc8deb49gcbfe5474444242564630353t....................................5232011000017giecaaddccdefghiijjkkgfkjkgkggee8efd68iecfha697646352473420033a....................................314312000004cjkhfefggfghijlmmmmmmlgkmkjlnkifd9hhg87jfefie7aa855353374121005o....................................513211000018ejljhijjjijjmnooonnnnkklolinkljhddhig96hggfki99cb65453467011003p....................................b1211100004ahkljjklllkklnopppooooooopkjmkkihffhigb6gkgfmjb9dc9554425600001hf.....................................1110100015cikkjjkmmmllmnooooonnnnnopjjlkjiijiikgd8fkgfnleadeb754635510002b......................................5010000027djjjjjklmmlmmmnpppponnnoooilmkjklmllljgbgjhgmlgabdd964724410002j......................................8100000039gjkkjkllmnmnnnprrqrqqppppnimnkmnoopnolliihhiklibbffa96715410004k.......................................30000013bikkkjkllmnoopprssssssrqppokmnnppqrsrqnokjjhillkcafhca9824410009........................................60000105ejjjjkklmmnpqqrstttttsrqppoooppqrstvusprolkihlmkeafgfca73621001a.........................................2111119ikjjjjkllmorssstuttttssssrrppqsssuuvvuttrnlhfmkkgbeggec84611004..........................................610102ejjjjjjjigjortttuuuuttttttssrrstuuvvutrppmlgeglmjfcdfggd9541101a..........................................610114hjjjjihheefilnpprtutttttssststttuttronhfedgefdkkkgccfghfa4302019...........................................40216ijjjighjhdda9a9cgjmorrrrsrstssssqomib5223868cdegifdcfgiid421207............................................82128ijjiefihghc6421104aeimopqrssssqomd400000006aacbcdcccghike321117.............................................2139ikjhfgfede82000000004cjnpssssromh60000258afijhhiihdchijlf32101..............................................5229jkjgefbaddegjlkga52125dkoqsssqnkfa89bfjnpqsqpmmkkkheijklf42109..............................................b229kkifdaeehkortusqoljgeceimpsstqnjhgghijjkiklihkkkllkgjjkle32009...............................................118kkjffhiklmljkkijijkkigegkpsttplhghihedfc89adfeaehjkikklle2100................................................217kkjghiiidbc830024eefhgefjptutojhgggee930040577dcehjklkllc1000.................................................05jkjijifa964e00010c9ggfffiptutnjihiieajd0000ek848dgjmlklla0009.................................................04ikkjjhd844dn40004thbkhgfjptutokijomagmm4006mifcbcejnmlll9000..................................................03jkklkhca9bgki737jnidhkghkpstroljjomhgijkjllljhfhihkonllm8001lpu..........................................rqo..03ikllmkigffiklmkkkkjlkkfikpstromkilmkgddgilljhfhjlmnonmll805gptuq........................................liopni63jkllmlkihggijkigfgilkigjkpstsomljkmlljfdefhhijlllnoponlla7mqsqhe........................................kfimpni4jklmmllllmlkjjijkmlmkjjlkosusommllmonnnnnoponnoonoppoomlcdsrolkk........................................pklkmnm6kklmnnnnoppqqppooonmljkllpsuspnnmmopppoppqqqpqppppqqpomleisnonm.........................................qlnnpmm9jklmnoopqqrqqqppqponlklkmqtuspnnnnoqqqpppppqrrqrqqrqpnmlfjqosoo.........................................qmnmqnkcjkmmnooqrrrrqqrrrqpnlkkknqtvrponnnoqrrrqrrrrsssrrrqqpnmkghnnrpp.........................................qnonpnldiklnopqqrrrrrrrsrqpnklkmorturqonnnnprsrrrrstsssssrqqonllfhmrsrot.........................................popqpiciklnopqsssrsrssrrqpmkklnprttsqomnnnprssrssrsttsssrqpomlkdffpttqu.........................................qopnlebijlmnpqsssrrsrssrqnmkjkoprtusqpnmlnpqsssrsssssstsrqpnmkjecinruq..........................................soqmkhchjkmnpqrrssssrqrrpomjjknpsuusrpnmllprrssssssssssrqpomlkifjikmss...........................................pqkjijfiklnopqrrrsssrrrqomjlmnpsuvsrpopnkorrsssssrsssrqppnmkjhhnlkkrt...........................................ppjlonfhjkmopqrrrrrrrrrqomnponptvvuqpqrqomrssssssrrrqqpponlkigiprmjst...........................................pqikqpghiklmopqqrrrrrrrppmprplnrstupoqtspmprssssssrrqqooomljieissklur...........................................oqoklmigijlmnopqrrrsrrrpolpqniknqrrolmppolnqsssssrrqqponnmljhdkomlss.............................................lpqmgieijkmnnopqrrsssrpnkmi53blopom402ilknqrtssssrqqponnmljgejjqrqq.............................................plpqojehjklmnopqrrrsrpomji9205hjkle478ghkoqrtttrrqppoonmmligfmqrppt.............................................ronmljffikmlmnopqrrrrqpmjdbgkkgddfhgjgfhnqrsstsrqqppponmmkihhlmpqt...............................................rponoifikmlmnnpqqqsrsrpligiknnkimonmmnqrrsssssrqqppponnmkjikqrqtu...............................................srqqqjghjmmlmnoppqrrrrqomllmpqrqrrqpnopqrsssrrqpppponmmmkjilrssu.................................................qqolhihjlmmmnnopqqrrqqqnnnnqrqrpprrolpqrssssqqooponmmmmlkjknqr.......................................................jjjlmllmnnnpqrrqqqnkoqssrsonsqpmpqqqrssqpononnmmnmlkk...........................................................kkjklllmmmnoqrqqppmmmpssqooqurqonmnnmnpppomnnnmnmlllk............................................................kkllllmmmmopppmllnnnmmorrrqlkmponljhhgloommmmmmmlmm.............................................................klkllkklllmllkiklnnihihhiihghghjmlifhifjnmmmmmmmlnm.............................................................klllkkklkllgjifjkjgfeedegfdcbbbaced79hlhmmmmmlmmmnm.............................................................llmlkkkkkkjflkdedb89abbabadfihjjgb635dmmmllmmmnnnnm.............................................................llmmlkkkllkjmf325afjjmoonmpqrpnkifgiihknmmlmmmnnnnm..............................................................mmmlkkkllllkheddefhkprqrpqpsqkjjklmoommlmlllmmnnnl..............................................................llmmkkkklllmmlkjhghilnnnnnonmlkklnoooomlllllmmnnm...............................................................klllkkkkkklmoonljiiiijjjiiijihjklmopoomkkkllmmnnm...............................................................kklkkkkkkjkmnmlkjihggfcb899cefgjlnonnnmkkkllmmmmk................................................................kkkkkjjjijkmmmljhgfdb999bdefhkmnnnnnmmlkkklllll.................................................................kkkjjjjjiijlmmmmkjjjjkjjjklmnnooonnnmmlllllllkj.................................................................ijiiiiijjijllmnnnnmoppppoopqqqqqpnnnmmlllllljji.................................................................kgiiiiijjjkkmnnpqqqrsrrrqrttsssrqoonnmlllkkjihl.................................................................lhghhiijijklmoopqrrstssrrrstsssrqpoonmllkkjigim.................................................................mkffghhiijklmoopqrsrstsrsrssrrrqqponmmlkkjiggln.................................................................mljeefgghhikmnopprrqrrrqrrrqqrqqponmkkjihgeflnn.................................................................mmliddefffghlmnnmnopppqpqrqqoonoonlkhgffedejnon.................................................................mnmliecdddcdhijlkjmnpqnnopponlklmkigddcbcdimopn.................................................................mmmmlifca9aabeehfijmlmnmllmmkjfhhgebabadfimoppn..................................................................nnnmlifda77689bdeehhjljjhgiedbdba89bcegjlnppon..................................................................nnnnnljgec8546669abcghfeccb8863359defhjlmoppon..................................................................nnnnnmlihgfc9422346688a9763120159eghijlmopppon..................................................................mnnonnmkjiihgc9420122233000147cfhjjjjklmopppon..................................................................mnnoonmmlkkjjihfa4200011259cfhjjkllkklmnopppon..................................................................mnnoponmmlkkkkkkigc8557acfiklllklllkllnoooppnm.................................................................jmnnopoonmlkkkklmmmljhhhiikmnnnmllllllnopppponm.................................................................mmnnoopoonmllllllmnpqqpoonopponmmllllnopppponmmr...............................................................2zlmnooooonnmlllllmnprssrrrrrqonlllllmoopopponmmw0.............................................................0azlmmopooponmllkkllmnprrrrrrqpnlkkllmnpppppponloz1.............................................................0hzpmmnooppponmllkllllnprrqqpnmmlklmmnoppppooomlrz70...........................................................10kzylmnnoopppomlllkllllnppqpnmlmllmnmoppqpponnmkxzd02.........................................................300lzzomnoopopooomlllllkkloopolmmmmmnnnoppqpponnlmzze01........................................................4200kzzymmnopppooonmmmmmlkkmoonmmmlmnnnoppqppponnluzzd003.......................................................3100hzzzrmnooppqpoonmmmmmkjjkkkllmnnmnopppqppooomozzza0023.....................................................42100dzzzzomnoppppponnnnnnmkihikmmnnnmnoppqpppoonmzzzz600123...................................................4321007zzzzymnnopqppoommnoonmlkklmmmnnnopqpppooonnvzzzz1001234.................................................43321001zzzzzxmnoppppoonmnnoonnnmmmmmmnoppqppponnnuzzzzw000122344.............................................5433321000vzzzzzvmnjkppoonnnoppoooooooonopppppponnntzzzzzm00012233344..........................................44333322100kzzzzzzvmkjooonmnnopqqqppppponnopppponnntzzzzzzd0011223334344.....................................443333333221008zzzzzzzvmnoonnnnmnoppppooonnnnopppoonmvzzzzzzz1000122333333344.................................43333333333221000yzzzzzzzwmnnnnmmmlmooonnnmmmnnooooonnwzzzzzzzs000122333333233344.............................4433223333333221000lzzzzzzzzxnmnnmmmmlmmmmmmllmnooooonoyzzzzzzzzf00012233332332333344.........................4433222333333332221005zzzzzzzzzzpmmmllmmkllmmlmmnoooonnqzzzzzzzzzz20001223332233223333344.....................543322222333333333221000uzzzzzzzzzzqlllllmllmlmmnnnnnnnmtzzzzzzzzzzs0001122333223222233333334.................54433322213333333333221000fzzzzzzzzzzztllkllllmmnnnnnnnmmuzzzzzzzzzzzd000112222222223222333333344.............54433332222133333333322210002zzzzzzzzzzzzxlkkklllmnnnmmmmnyzzzzzzzzzzzz0000122222222332222223333333344........5433333332221233333333232221000rzzzzzzzzzzzzznjkkkkllmmmmmpzzzzzzzzzzzzzm000112222222233331222233333333344....544333333322221333333332222221000czzzzzzzzzzzzzzpjjkllmmmmmtzzzzzzzzzzzzzz600012222222222233222322233233333336544333333332222123333322322222211000yzzzzzzzzzzzzzzvllmnooooxzzzzzzzzzzzzzzv000122222222222223312222222222223334333333333322222133333322233222221000lzzzzzzzzzzzzzzzzropppuzzzzzzzzzzzzzzzzh0001222222222222233222222222223233333333333333222221233333333222222210007zzzzzzzzzzzzzzzxzzzzzyzzzzzzzzzzzzzzzz50001222332222333333212222222223333333333333322222221001333333233322210000vzzzzzzzzzzzzze68a86744pzzzzzzzzzzzzzv00001223332222333333322322222223333333333333222222222200013333333322211000lzzzzzzzzzzzw10000000000ezzzzzzzzzzzzj00012233333223333332012332233333233233233333222222232221000223333322221000azzzzzzzzzzr00000000000007zzzzzzzzzzz8000122333332223332101233222222332222332233333322232222221001233333222210000zzzzzzzzzo0000011111000004zzzzzzzzzy0000122333333322210012222322223333222333333333322222222222123232233222211000szzzzzzzt000001222221000003zzzzzzzzl0001122233332222001222222232333333222323333332333222222222333232232222221000gzzzzzzz7000001233332100003nzzzzzzz80001122223322222212222222223232322222"},me=document.getElementById('me'),pic=document.getElementById('hi'),mg=me.getContext('2d'),px=[];
+const STOPS=[[0,12,74,83],[.25,47,127,134],[.5,255,107,74],[.75,255,176,156],[1,241,251,248]];
+const TONE=Array.from({length:36},(_,k)=>{const v=k/35;let a=0;while(a<3&&v>STOPS[a+1][0])a++;const p=STOPS[a],q=STOPS[a+1],f=(v-p[0])/(q[0]-p[0]);return`rgb(${[1,2,3].map(c=>Math.round(p[c]+(q[c]-p[c])*f))})`});
+for(let i=0;i<FACE.d.length;i++){if(FACE.d[i]==='.')continue;const x=i%FACE.w,y=i/FACE.w|0,r=rnd(i,5);
+ // the cut edges of the photo dissolve
+ const edge=Math.min((FACE.h-y)/20,y>FACE.h*.75?Math.min(x+1,FACE.w-x)/12:1);if(r>edge*1.15)continue;
+ px.push({x,y,k:parseInt(FACE.d[i],36),r,q:rnd(i,6),dx:still?0:-60-90*rnd(i,7),dy:still?0:(rnd(i,8)-.35)*120,vx:0,vy:0,wait:still?0:.15+x/FACE.w*.5+r*.5,e:edge})}
+px.sort((a,b)=>a.k-b.k);let mw=0,born=-1;
+function portrait(dt){
+ const b=pic.getBoundingClientRect();if(b.bottom<-80)return;const d=Math.min(devicePixelRatio||1,2),w=Math.round(b.width*1.3*d),h=Math.round(b.height*1.3*d);
+ if(me.width!==w||me.height!==h){me.width=w;me.height=h}if(born<0)born=t;
+ const s=b.width*d/FACE.w,ox=b.width*.15*d,oy=b.height*.15*d,mx=(mouse.x-b.left)*d/s,my=(mouse.y-b.top)*d/s,f=Math.min(2,dt*60),age=t-born,scan=(t*26)%260-60;
+ mg.clearRect(0,0,w,h);let k=-1;
+ for(const p of px){
+  if(age>p.wait){const X=p.x+p.dx-mx,Y=p.y+p.dy-my,q=X*X+Y*Y;if(q<50){const z=(1-Math.sqrt(q/50))*.9/Math.sqrt(q+.3);p.vx+=X*z*f;p.vy+=Y*z*f}
+   p.vx=(p.vx-p.dx*.045*f)*Math.pow(.84,f);p.vy=(p.vy-p.dy*.045*f)*Math.pow(.84,f);p.dx+=p.vx*f;p.dy+=p.vy*f}
+  if(p.k!==k){if(k>=0)mg.fill();k=p.k;mg.fillStyle=TONE[k];mg.beginPath()}
+  const g1=Math.max(0,1-Math.abs(p.x+p.y*.35-scan)/9),loose=p.e<1?(1-p.e)*2.2*Math.sin(t*1.3+p.q*6.3):0,z=s*(.84+.16*g1-.1*Math.max(0,Math.sin(t*2+p.q*6.3)))*(p.e<1?.55+.45*p.e:1);
+  mg.rect(ox+(p.x+p.dx+loose*.5+.5)*s-z/2,oy+(p.y+p.dy+loose+.5)*s-z/2,z,z)}
+ mg.fill()}
+pic.onclick=()=>{if(!still)for(const p of px){const a=p.q*6.283,v=3+p.r*9;p.vx+=Math.cos(a)*v;p.vy+=Math.sin(a)*v}};
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;small=W<760;N=small?840:MAX;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0)}
+const rect=s=>{const b=s.stage.getBoundingClientRect();return{x:b.left,y:b.top,w:b.width,h:b.height,top:s.el.getBoundingClientRect()}};
+function frame(now){
+ const dt=Math.min(.05,(now-last)/1000||.016);last=now;if(!still)t+=dt;
+ let best=null,most=0;for(const s of secs){const b=s.el.getBoundingClientRect(),v=Math.min(H,b.bottom)-Math.max(0,b.top);if(v>most){most=v;best=s}}
+ g.clearRect(0,0,W,H);
+ if(best&&most>H*.12){
+  const R=rect(best),fresh=cur!==best;const face=best.id==='top'&&pic.getBoundingClientRect();const words=best.scene==='river'?[...best.el.querySelectorAll('h1,h2,p,.mail,.go,button:not(#hi)')].map(e=>e.getBoundingClientRect()):[];
+  if(fresh){cur=best;for(const p of ps){p.mix=0;p.hold=0;if(best.scene==='pay'||best.scene==='river')p.u=p.u%1}}
+  if(best.scene==='docs'&&t-ask.at>3.2)ask={at:t,k:(ask.k+3)%8};
+  // draw only inside the current colour band
+  g.save();g.beginPath();g.rect(0,R.top.top,W,R.top.height);g.clip();under[best.scene](R);
+  const groups=[[],[],[]];
+  for(let i=0;i<N;i++){const p=ps[i],o=scenes[best.scene](p,i,R,still?0:dt);
+   if(!o){p.s+=(0-p.s)*.12;if(p.s>.2)groups[p.c].push(p);continue}
+   const X=R.x+o[0]*R.w,Y=R.y+o[1]*R.h;p.mix=Math.min(1,p.mix+dt*(.5+p.r));
+   if(p.jump||still){p.x=X;p.y=Y;p.jump=0}else{const e=p.mix<1?.03+p.mix**2*.4:1;p.x+=(X-p.x)*e;p.y+=(Y-p.y)*e}
+   p.ox=p.x;p.oy=p.y;const dx=p.x-mouse.x,dy=p.y-mouse.y,q=dx*dx+dy*dy;
+   if(q<12100&&best.scene!=='price'){const f=(1-Math.sqrt(q)/110)*34/Math.sqrt(q+1);p.ox+=dx*f;p.oy+=dy*f}
+   const hid=words.some(b=>p.ox>b.left-14&&p.ox<b.right+14&&p.oy>b.top-10&&p.oy<b.bottom+10)||face&&(((p.ox-face.left)/face.width-.5)/.37)**2+(((p.oy-face.top)/face.height-.47)/.48)**2<1;p.s+=((hid?0:o[2])-p.s)*(still?1:hid?.35:.15);p.c=o[3];groups[o[3]].push(p)}
+  const col=COLORS[best.id];[2,0,1].forEach(k=>{g.fillStyle=col[k];g.beginPath();for(const p of groups[k]){const x=p.ox??p.x,y=p.oy??p.y;g.moveTo(x+p.s,y);g.arc(x,y,Math.max(.01,p.s),0,6.284)}g.fill()});
+  over[best.scene]?.(R);g.restore();
+ }
+ portrait(still?0:dt);
+ if(wasDown&&t>=downUntil){wasDown=false;state.textContent='Back up. The waiting payments went through. Lost: 0.';kill.disabled=false}
+ if(!still)requestAnimationFrame(frame)
+}
+const kill=document.getElementById('kill'),state=document.getElementById('state');
+kill.onclick=()=>{if(still){state.textContent='Payments wait at the gate until the engine is back. Lost: 0.';return}downUntil=t+4;wasDown=true;kill.disabled=true;state.textContent='Engine down. Payments wait in Kafka.'};
+const copy=document.getElementById('copy');copy.onclick=()=>navigator.clipboard.writeText('ayushyadavspn01@gmail.com').then(()=>copy.textContent='Copied',()=>copy.textContent='Select the address to copy it');
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mouse.x=e.clientX;mouse.y=e.clientY}});document.addEventListener('pointerleave',()=>mouse.x=-999);
+addEventListener('resize',()=>{size();still&&frame(0)});if(still)addEventListener('scroll',()=>frame(0),{passive:true});
+size();for(const p of ps){p.x=W*p.u;p.y=H*(.4+p.q*.6);p.mix=0}
+document.fonts.ready.then(()=>requestAnimationFrame(frame));
+}
+</script>
+</body>
+</html>
